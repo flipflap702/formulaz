@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Formularz esportowy</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f9;
+      padding: 20px;
+    }
+    .kartka {
+      max-width: 650px;
+      margin: 0 auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .autor {
+      font-size: 12px;
+      color: gray;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 5px;
+    }
+    .numer {
+      text-align: right;
+      margin-bottom: 20px;
+    }
+    input[type="text"], input[type="number"], select {
+      border: none;
+      border-bottom: 2px solid #333;
+      outline: none;
+      padding: 4px;
+      font-size: 15px;
+      background: transparent;
+    }
+    .wiersz {
+      margin-bottom: 20px;
+    }
+    .dwie-kolumny {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+    .sociale a {
+      display: block;
+      margin-bottom: 15px;
+      text-decoration: none;
+      color: #333;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    .przyciski {
+      text-align: center;
+      margin-top: 30px;
+    }
+    button {
+      padding: 10px 25px;
+      font-size: 16px;
+      margin: 0 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="kartka">
+    <div class="autor">Julia Lange 2F</div>
+    <h1>Formularz esportowy</h1>
+    
+    <form>
+      <div class="numer">
+        <label>nr: <input type="text" size="8"></label>
+      </div>
+
+      <div class="wiersz">
+        <label>Imię: <input type="text" size="25"></label>
+      </div>
+
+      <div class="wiersz">
+        <label>RANGA: <input type="text" size="20"></label>
+      </div>
+
+      <div class="dwie-kolumny">
+        <label>Wiek: <input type="number" style="width: 70px;"></label>
+        <label>Kontakt: <input type="text" size="25"></label>
+      </div>
+
+      <div class="dwie-kolumny">
+        <label>Województwo: 
+          <select>
+            <option value="">-- wybierz --</option>
+            <option>dolnośląskie</option>
+            <option>kujawsko-pomorskie</option>
+            <option>lubelskie</option>
+            <option>lubuskie</option>
+            <option>łódzkie</option>
+            <option>małopolskie</option>
+            <option>mazowieckie</option>
+            <option>opolskie</option>
+            <option>podkarpackie</option>
+            <option>podlaskie</option>
+            <option>pomorskie</option>
+            <option>śląskie</option>
+            <option>świętokrzyskie</option>
+            <option>warmińsko-mazurskie</option>
+            <option>wielkopolskie</option>
+            <option>zachodniopomorskie</option>
+          </select>
+        </label>
+        <label>Pytania: <input type="text" size="25"></label>
+      </div>
+
+      <div class="dwie-kolumny" style="margin-top: 30px;">
+        <div>
+          <h3><u>Język</u></h3>
+          <p><label>Angielski <input type="checkbox"></label></p>
+          <p><label>Polski <input type="checkbox"></label></p>
+          <p><label>Inny <input type="checkbox"></label></p>
+        </div>
+
+        <div class="sociale">
+          <a href="https://instagram.com" target="_blank">📷 - Udostępnione na Instagramie</a>
+          <a href="https://facebook.com" target="_blank">📘 - Udostępnione na Facebooku</a>
+        </div>
+      </div>
+
+      <div class="przyciski">
+        <button type="submit">SUBMIT</button>
+        <button type="reset">Reset</button>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
